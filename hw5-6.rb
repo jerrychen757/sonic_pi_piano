@@ -1,6 +1,6 @@
 use_bpm 60
 use_synth :piano
-PATTERN = [0, 1, 2, 3, 1, 2, 3, 3]
+PATTERN = [0, 1, 2, 3, 2, 1, 3, 0]
 
 
 define :play_bar do |voicing, rate=0.25|
@@ -34,4 +34,5 @@ with_fx :reverb, room: 0.7, mix: 0.4 do
     play_bar v, 0.25
   end
 end
+
 
